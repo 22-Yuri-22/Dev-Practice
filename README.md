@@ -2,12 +2,6 @@
 
 A multi-stack practice repository for storing exercises and experiments across different programming languages, frameworks, and stacks.
 
-## Projects & Practice Index
-
-| Stack / Folder | Project | Description |
-| :--- | :--- | :--- |
-| `React/content_rating` | Content Rating (`lab2_dislike`) | React + Vite practice app |
-
 ## Current Tech Stack
 
 - **Frontend:** React, Vite, JavaScript
