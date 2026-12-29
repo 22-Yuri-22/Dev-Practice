@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="e" id="first_heading">
+        "Hi"
+    </h1>
+
+    <div class="container e">
+        <P>hello</P>
+        1
+    </div>
+
+    <div class="container e">
+        2
+    </div>
+
+    <div class="container e">
+        3
+    </div>
+
+
+    <p class="e">
+        this is a p tag
+    </p>
+
+    <a  class="e" id="aTarget" href="Script.js">tag</a>
+
+    <button id = changecolorID onclick="changeColor()">changeColor</button>
+    <button ></button>
+    
+</body>
+
+
+<script>
+    let firstHeading = document.getElementById("first_heading")
+    console.log(firstHeading);
+    let divCon = document.querySelector(".container")
+    console.log(divCon)
+    let pTag = document.querySelector("p")
+    console.log(pTag)
+
+
+    let divAll = document.getElementsByClassName("container")
+    console.log(divAll)
+
+    for(let contents of divAll){
+        console.log(contents.textContent)
+    }
+
+
+
+    console.log(divAll[0].textContent)
+
+    for(let i = 0; i < divAll.length; i++){
+        divAll[i].innerHTML = "New Container " + i
+        console.log(divAll[i].textContent)
+    }
+
+    
+    let aTag = document.getElementById("aTarget")
+    aTag.href = "Main.html"
+
+    firstHeading.innerHTML = "New Header"
+
+    function changeColor(){
+        let body = document.querySelector("body")
+        body.style.backgroundColor = "black"
+
+        let elements = document.getElementsByClassName("e")
+        for (let el of elements) {
+        el.style.color = "rgb(255, 255, 255)";
+
+        let buttonMessage = document.getElementById("changecolorID")
+        buttonMessage.innerHTML = "Succesfully change"
+    }
+    }
+
+   
+
+</script>
+
+</html>
